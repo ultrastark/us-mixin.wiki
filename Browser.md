@@ -1,6 +1,4 @@
-# us-mixin - Browser
-
-contain scss mixin for different browser
+Contain scss mixin for different browser
 
 ## Installing
 
