@@ -17,7 +17,7 @@ npm i @ultrastark/us-mixin --save
 Then import it in you style.scss
 
 ```
-@import '~@ultrastark/us-mixin/reset/reset';
+@import '~@ultrastark/us-mixin/utilities/reset';
 ```
 
 ## Authors
