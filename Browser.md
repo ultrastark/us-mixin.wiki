@@ -1,4 +1,4 @@
-# us-mixin - grid
+# us-mixin - Browser
 
 contain scss mixin for different browser
 
