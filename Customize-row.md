@@ -13,7 +13,7 @@ npm i @ultrastark/us-mixin --save
 Then import it in you style.scss
 
 ```
-@import '~@ultrastark/us-mixin/utilities/row';
+@import '~@ultrastark/us-mixin/utilities/customize-row';
 ```
 
 ## Authors
