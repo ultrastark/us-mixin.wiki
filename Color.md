@@ -23,20 +23,24 @@ ex:
 ```
 // 'base/colors.scss'
 
-$primary: #3880ff;
-$secondary: #0cd1e8;
-$tertiary: #7044ff;
-$success: #10dc60;
-$warning: #ffce00;
-$danger: #f04141;
-$light: #f4f5f8;
-$medium: #989aa2;
-$dark: #222428;
+$us-color-settings: (
+  primary: (
+    base: #3880ff,
+    contrast: #000,
+    shade: #3880FF,
+    tint: #84B1FF,
+    trans: rgba(#3880ff, 0.9)
+  ),
+  secondary: (
+    base: #0cd1e8,
+  )
+)
 
 $color-darken: 12%;
 $color-lighten: 12%;
 $color-opacity: 0.3;
 ```
+`Remark, you if you didn't set any value, the mixin will create default with the base value you gave`
 
 @import 'base/colors';
 
