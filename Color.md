@@ -41,10 +41,16 @@ $color-lighten: 12%;
 $color-opacity: 0.3;
 ```
 `Remark, you if you didn't set any value, the mixin will create default with the base value you gave`
+`to use the constrast, add **.contrast-content** class which gonna add contrast color to all the child elements`
 
 @import 'base/colors';
 
 @import '~@ultrastark/us-mixin/color/mixin';
+@import '~@ultrastark/us-mixin/color/utilities';
+
+or
+
+@import '~@ultrastark/us-mixin/color/utilities/color';
 
 ## List of mixins
 
@@ -74,7 +80,7 @@ h1 {
   background: color('secondary', 'light', 0.5);
 }
 <div class="bg-primary color-primary border-primary"></div>
-<div class="bg-secondary-light color-secondary-dark border-default-warning"></div>
+<div class="bg-secondary-light color-secondary-dark border-default-warning contrast-content"></div>
 ```
 
 ## Authors
