@@ -45,7 +45,6 @@ $color-opacity: 0.3;
 
 @import 'base/colors';
 
-@import '\~@ultrastark/us-mixin/color/mixin';  
 @import '\~@ultrastark/us-mixin/color/utilities';
 
 or
