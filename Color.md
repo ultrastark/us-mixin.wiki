@@ -45,11 +45,11 @@ $color-opacity: 0.3;
 
 @import 'base/colors';
 
-@import '\~@ultrastark/us-mixin/color/utilities';
+@import '\~@ultrastark/us-mixin/utilities';
 
 or
 
-@import '\~@ultrastark/us-mixin/color/utilities/color';
+@import '\~@ultrastark/us-mixin/utilities/color';
 
 ## List of mixins
 
