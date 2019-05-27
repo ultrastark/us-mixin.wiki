@@ -40,8 +40,7 @@ $color-darken: 12%;
 $color-lighten: 12%;
 $color-opacity: 0.3;
 ```
-`Remark, you if you didn't set any value, the mixin will create default with the base value you gave`
-`to use the constrast, add **.contrast-content** class which gonna add contrast color to all the child elements`
+`Remark, you if you didn't set any value, the mixin will create default values (shade, tint, trans, contrast) with the base value you gave`  
 
 @import 'base/colors';
 
@@ -81,6 +80,8 @@ h1 {
 <div class="bg-primary color-primary border-primary"></div>
 <div class="bg-secondary-light color-secondary-dark border-default-warning contrast-content"></div>
 ```
+
+**contrast-content**: Apply to contrast color to all child element
 
 ## Authors
 
