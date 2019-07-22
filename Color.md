@@ -39,6 +39,8 @@ $us-color-settings: (
 $color-darken: 12%;
 $color-lighten: 12%;
 $color-opacity: 0.3;
+$gradient-rotation: 200deg;
+
 ```
 `Remark, you if you didn't set any value, the mixin will create default values (shade, tint, trans, contrast) with the base value you gave`  
 
