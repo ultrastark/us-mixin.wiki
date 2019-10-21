@@ -27,8 +27,12 @@ $us-color-settings: (
   primary: (
     base: #3880ff,
     contrast: #000,
-    shade: #3880FF,
-    tint: #84B1FF,
+    dark: #3880FF,
+    darker: #3880FF,
+    darkest: #3880FF,
+    light: #84B1FF,
+    lighter: #84B1FF,
+    lightest: #84B1FF,
     trans: rgba(#3880ff, 0.9)
   ),
   secondary: (
@@ -36,8 +40,12 @@ $us-color-settings: (
   )
 )
 
-$color-darken: 12%;
-$color-lighten: 12%;
+$color-dark: 12%;
+$color-darker: 15%;
+$color-darkest: 18%;
+$color-light: 12%;
+$color-lighter: 15%;
+$color-lightest: 18%;
 $color-opacity: 0.3;
 $gradient-rotation: 200deg;
 
