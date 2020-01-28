@@ -1,12 +1,5 @@
 # This repository contain
 
-## Mixins
-
-* [browser](https://github.com/ultrastark/us-mixin/wiki/browser)
-* [color](https://github.com/ultrastark/us-mixin/wiki/color)
-* [grid](https://github.com/ultrastark/us-mixin/wiki/grid)
-* [shadow](https://github.com/ultrastark/us-mixin/wiki/shadow)
-
 ## Utilities
 
 * [reset](https://github.com/ultrastark/us-mixin/wiki/reset)
